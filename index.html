@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff8c42">
+  <meta name="description" content="パフォーマンスアーティスト K@ITO がしょうかいする 8つのめのふしぎ。子供向けの錯視たんけんアプリ。">
+  <title>錯視ラボ｜目のふしぎを たんけんしよう</title>
+
+  <!-- アイコン -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="錯視ラボ">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 背景のキラキラ -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="sparkle s1"></span>
+    <span class="sparkle s2"></span>
+    <span class="sparkle s3"></span>
+    <span class="sparkle s4"></span>
+    <span class="sparkle s5"></span>
+    <span class="sparkle s6"></span>
+    <span class="sparkle s7"></span>
+    <span class="sparkle s8"></span>
+    <span class="bubble b1"></span>
+    <span class="bubble b2"></span>
+    <span class="bubble b3"></span>
+  </div>
+
+  <main id="app">
+
+    <!-- ====== ホーム画面 ====== -->
+    <section id="home" class="view active">
+      <header class="hero">
+        <div class="hero-stars" aria-hidden="true">
+          <svg viewBox="0 0 40 40" class="star star-a"><polygon points="20,2 24,16 38,18 27,28 30,40 20,33 10,40 13,28 2,18 16,16" fill="#ffd966"/></svg>
+          <svg viewBox="0 0 40 40" class="star star-b"><polygon points="20,2 24,16 38,18 27,28 30,40 20,33 10,40 13,28 2,18 16,16" fill="#ffb3d1"/></svg>
+          <svg viewBox="0 0 40 40" class="star star-c"><polygon points="20,2 24,16 38,18 27,28 30,40 20,33 10,40 13,28 2,18 16,16" fill="#6bc5d9"/></svg>
+        </div>
+        <h1><ruby>錯視<rt>さくし</rt></ruby>ラボ</h1>
+        <p class="hero-sub"><ruby>目<rt>め</rt></ruby>のふしぎを<ruby>探検<rt>たんけん</rt></ruby>しよう！</p>
+        <img class="hero-kito" src="images/hero_kito.png" alt="パフォーマンスアーティスト K@ITO">
+        <p class="hero-host"><ruby>案内人<rt>あんないにん</rt></ruby>：パフォーマンスアーティスト <strong>K@ITO</strong></p>
+      </header>
+
+      <div class="cards">
+        <button class="card card-1" data-target="ebbinghaus" aria-label="同じ大きさ">
+          <img class="card-kito" src="images/kito_puzzled.png" alt="">
+          <div class="card-svg">
+            <svg viewBox="0 0 200 100">
+              <g transform="translate(60,50)">
+                <circle cx="0" cy="-30" r="6" fill="#cfd8dc"/>
+                <circle cx="21" cy="-21" r="6" fill="#cfd8dc"/>
+                <circle cx="30" cy="0" r="6" fill="#cfd8dc"/>
+                <circle cx="21" cy="21" r="6" fill="#cfd8dc"/>
+                <circle cx="0" cy="30" r="6" fill="#cfd8dc"/>
+                <circle cx="-21" cy="21" r="6" fill="#cfd8dc"/>
+                <circle cx="-30" cy="0" r="6" fill="#cfd8dc"/>
+                <circle cx="-21" cy="-21" r="6" fill="#cfd8dc"/>
+                <circle cx="0" cy="0" r="14" fill="#ff8c42"/>
+              </g>
+              <g transform="translate(150,50)">
+                <circle cx="0" cy="-32" r="14" fill="#cfd8dc"/>
+                <circle cx="30" cy="-10" r="14" fill="#cfd8dc"/>
+                <circle cx="19" cy="26" r="14" fill="#cfd8dc"/>
+                <circle cx="-19" cy="26" r="14" fill="#cfd8dc"/>
+                <circle cx="-30" cy="-10" r="14" fill="#cfd8dc"/>
+                <circle cx="0" cy="0" r="14" fill="#ff8c42"/>
+              </g>
+            </svg>
+          </div>
+          <h2><ruby>同<rt>おな</rt></ruby>じ<ruby>大<rt>おお</rt></ruby>きさ？</h2>
+          <p>まんなかの<ruby>丸<rt>まる</rt></ruby>、どっちが<ruby>大<rt>おお</rt></ruby>きい？</p>
+        </button>
+
+        <button class="card card-2" data-target="muller" aria-label="長さくらべ">
+          <img class="card-kito" src="images/kito_wand.png" alt="">
+          <div class="card-svg">
+            <svg viewBox="0 0 200 100">
+              <g stroke="#37474f" stroke-width="3" stroke-linecap="round" fill="none">
+                <line x1="40" y1="35" x2="160" y2="35"/>
+                <line x1="40" y1="35" x2="55" y2="22"/>
+                <line x1="40" y1="35" x2="55" y2="48"/>
+                <line x1="160" y1="35" x2="145" y2="22"/>
+                <line x1="160" y1="35" x2="145" y2="48"/>
+                <line x1="40" y1="75" x2="160" y2="75"/>
+                <line x1="40" y1="75" x2="25" y2="62"/>
+                <line x1="40" y1="75" x2="25" y2="88"/>
+                <line x1="160" y1="75" x2="175" y2="62"/>
+                <line x1="160" y1="75" x2="175" y2="88"/>
+              </g>
+            </svg>
+          </div>
+          <h2><ruby>長<rt>なが</rt></ruby>さくらべ</h2>
+          <p><ruby>上<rt>うえ</rt></ruby>と<ruby>下<rt>した</rt></ruby>、どっちが<ruby>長<rt>なが</rt></ruby>い？</p>
+        </button>
+
+        <button class="card card-3" data-target="color" aria-label="同じ色">
+          <img class="card-kito" src="images/kito_wink.png" alt="">
+          <div class="card-svg">
+            <svg viewBox="0 0 200 100">
+              <rect x="10" y="10" width="80" height="80" fill="#1a1a1a"/>
+              <rect x="35" y="35" width="30" height="30" fill="#888888"/>
+              <rect x="110" y="10" width="80" height="80" fill="#f0f0f0"/>
+              <rect x="135" y="35" width="30" height="30" fill="#888888"/>
+            </svg>
+          </div>
+          <h2><ruby>同<rt>おな</rt></ruby>じ<ruby>色<rt>いろ</rt></ruby>？</h2>
+          <p>ふたつの<ruby>四角<rt>しかく</rt></ruby>、<ruby>同<rt>おな</rt></ruby>じ<ruby>色<rt>いろ</rt></ruby>かな？</p>
+        </button>
+
+        <button class="card card-4" data-target="hermann" aria-label="黒い点">
+          <img class="card-kito" src="images/kito_magic.png" alt="">
+          <div class="card-svg">
+            <svg viewBox="0 0 200 100">
+              <rect x="0" y="0" width="200" height="100" fill="#ffffff"/>
+              <g fill="#222">
+                <rect x="20" y="10" width="30" height="30"/>
+                <rect x="60" y="10" width="30" height="30"/>
+                <rect x="100" y="10" width="30" height="30"/>
+                <rect x="140" y="10" width="30" height="30"/>
+                <rect x="20" y="50" width="30" height="30"/>
+                <rect x="60" y="50" width="30" height="30"/>
+                <rect x="100" y="50" width="30" height="30"/>
+                <rect x="140" y="50" width="30" height="30"/>
+              </g>
+            </svg>
+          </div>
+          <h2><ruby>黒<rt>くろ</rt></ruby>い<ruby>点<rt>てん</rt></ruby>が<ruby>出<rt>で</rt></ruby>る！？</h2>
+          <p><ruby>見<rt>み</rt></ruby>つめると<ruby>何<rt>なに</rt></ruby>かが…？</p>
+        </button>
+
+        <button class="card card-5" data-target="afterimage" aria-label="色がうかぶ">
+          <img class="card-kito" src="images/kito_orb.png" alt="">
+          <div class="card-svg">
+            <svg viewBox="0 0 200 100">
+              <circle cx="55" cy="50" r="28" fill="#22c55e"/>
+              <rect x="100" y="20" width="90" height="60" fill="#fff" stroke="#ddd" stroke-width="1.5" rx="4"/>
+              <text x="145" y="62" font-size="32" fill="#ff5fa2" text-anchor="middle" font-weight="bold">?</text>
+              <path d="M 86 50 L 100 50" stroke="#666" stroke-width="2" fill="none"/>
+              <path d="M 100 50 L 95 46 M 100 50 L 95 54" stroke="#666" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <h2><ruby>色<rt>いろ</rt></ruby>がうかぶ！</h2>
+          <p>じっと<ruby>見<rt>み</rt></ruby>つめると<ruby>反対<rt>はんたい</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>が…？</p>
+        </button>
+
+        <button class="card card-6" data-target="cafewall" aria-label="線がゆがむ">
+          <img class="card-kito" src="images/kito_focus.png" alt="">
+          <div class="card-svg">
+            <svg viewBox="0 0 200 100">
+              <rect width="200" height="100" fill="#888"/>
+              <g fill="#1a1a1a">
+                <rect x="0"   y="6"  width="40" height="20"/>
+                <rect x="60"  y="6"  width="40" height="20"/>
+                <rect x="120" y="6"  width="40" height="20"/>
+                <rect x="180" y="6"  width="20" height="20"/>
+                <rect x="20"  y="30" width="40" height="20"/>
+                <rect x="80"  y="30" width="40" height="20"/>
+                <rect x="140" y="30" width="40" height="20"/>
+                <rect x="0"   y="54" width="40" height="20"/>
+                <rect x="60"  y="54" width="40" height="20"/>
+                <rect x="120" y="54" width="40" height="20"/>
+                <rect x="180" y="54" width="20" height="20"/>
+                <rect x="20"  y="78" width="40" height="20"/>
+                <rect x="80"  y="78" width="40" height="20"/>
+                <rect x="140" y="78" width="40" height="20"/>
+              </g>
+            </svg>
+          </div>
+          <h2><ruby>線<rt>せん</rt></ruby>がゆがむ！</h2>
+          <p>まっすぐな<ruby>線<rt>せん</rt></ruby>が<ruby>斜<rt>なな</rt></ruby>めに<ruby>見<rt>み</rt></ruby>える</p>
+        </button>
+
+        <button class="card card-7" data-target="penrose" aria-label="ありえない三角">
+          <img class="card-kito" src="images/kito_rainbow.png" alt="">
+          <div class="card-svg">
+            <svg viewBox="0 0 200 100">
+              <g stroke="#37474f" stroke-width="2.5" stroke-linejoin="round">
+                <polygon points="100,15 60,80 75,85 105,30" fill="#ffd966"/>
+                <polygon points="100,15 95,30 135,85 150,80" fill="#ffb3d1"/>
+                <polygon points="65,82 145,82 130,72 80,72" fill="#6bc5d9"/>
+              </g>
+            </svg>
+          </div>
+          <h2>ありえない<ruby>三角<rt>さんかく</rt></ruby>！</h2>
+          <p><ruby>立体<rt>りったい</rt></ruby>として<ruby>存在<rt>そんざい</rt></ruby>できない<ruby>形<rt>かたち</rt></ruby></p>
+        </button>
+
+        <button class="card card-8" data-target="mobius" aria-label="終わらないリボン">
+          <img class="card-kito" src="images/kito_juggle.png" alt="">
+          <div class="card-svg">
+            <svg viewBox="0 0 200 100">
+              <path d="M 30 50 C 30 20, 100 20, 100 50 C 100 80, 170 80, 170 50 C 170 20, 100 20, 100 50 C 100 80, 30 80, 30 50 Z"
+                fill="none" stroke="#ff8c42" stroke-width="14" stroke-linecap="round"/>
+              <path d="M 30 50 C 30 20, 100 20, 100 50 C 100 80, 170 80, 170 50"
+                fill="none" stroke="#ff5fa2" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 3"/>
+            </svg>
+          </div>
+          <h2><ruby>終<rt>お</rt></ruby>わらないリボン</h2>
+          <p><ruby>表<rt>おもて</rt></ruby>と<ruby>裏<rt>うら</rt></ruby>が<strong>つながる</strong>！？</p>
+        </button>
+      </div>
+
+      <section class="sns-section">
+        <h2 class="sns-title">パフォーマンスアーティスト<br><strong>K@ITO</strong> の<ruby>世界<rt>せかい</rt></ruby></h2>
+        <p class="sns-sub">もっと<ruby>世界<rt>せかい</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみたい<ruby>人<rt>ひと</rt></ruby>はこちら！</p>
+
+        <div class="sns-links">
+          <a href="https://www.instagram.com/kaito_jack/" target="_blank" rel="noopener" class="sns-link sns-ig sns-featured">
+            <span class="sns-badge">おすすめ！</span>
+            <span class="sns-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </span>
+            <span class="sns-label">
+              <span class="sns-name">Instagram</span>
+              <span class="sns-desc">イベント・パフォーマンスの<ruby>様子<rt>ようす</rt></ruby>をお<ruby>届<rt>とど</rt></ruby>け！</span>
+              <span class="sns-handle">@kaito_jack</span>
+            </span>
+          </a>
+
+          <a href="https://lit.link/kaitojack" target="_blank" rel="noopener" class="sns-link sns-lit">
+            <span class="sns-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </span>
+            <span class="sns-label">
+              <span class="sns-name">リットリンク</span>
+              <span class="sns-desc">ぜんぶの リンクが ここに</span>
+            </span>
+          </a>
+
+          <a href="https://lin.ee/zn3tnVq" target="_blank" rel="noopener" class="sns-link sns-line">
+            <span class="sns-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+            </span>
+            <span class="sns-label">
+              <span class="sns-name"><ruby>公式<rt>こうしき</rt></ruby>LINE</span>
+              <span class="sns-desc">お<ruby>仕事<rt>しごと</rt></ruby>のおはなしも</span>
+            </span>
+          </a>
+        </div>
+
+        <button class="share-btn" data-share>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3"/>
+            <circle cx="6" cy="12" r="3"/>
+            <circle cx="18" cy="19" r="3"/>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+          </svg>
+          <span>アプリをシェアする</span>
+        </button>
+      </section>
+
+      <footer class="foot">
+        <p>つくった ばしょ・<ruby>錯視<rt>さくし</rt></ruby>ラボ</p>
+      </footer>
+    </section>
+
+    <!-- ====== エビングハウス錯視 ====== -->
+    <section id="ebbinghaus" class="view">
+      <button class="back" data-back>← もどる</button>
+      <h1><ruby>同<rt>おな</rt></ruby>じ<ruby>大<rt>おお</rt></ruby>きさ？</h1>
+      <p class="question">まんなかの オレンジの<ruby>丸<rt>まる</rt></ruby>、<br>どっちが<ruby>大<rt>おお</rt></ruby>きく<ruby>見<rt>み</rt></ruby>える？</p>
+
+      <div class="illusion-stage">
+        <img src="images/illusion_ebbinghaus.png" class="illusion-image" alt="エビングハウス錯視">
+      </div>
+
+      <button class="reveal-btn" data-reveal><ruby>答<rt>こた</rt></ruby>えを<ruby>見<rt>み</rt></ruby>る</button>
+
+      <div class="answer hidden" data-answer>
+        <img class="answer-kito" src="images/kito_celebrate.png" alt="">
+        <h2 class="answer-title">じつは<ruby>全<rt>ぜん</rt></ruby>ぶ<ruby>同<rt>おな</rt></ruby>じ<ruby>大<rt>おお</rt></ruby>きさ！</h2>
+        <p><ruby>右<rt>みぎ</rt></ruby>も<ruby>左<rt>ひだり</rt></ruby>も、まんなかの オレンジは まったく<ruby>同<rt>おな</rt></ruby>じサイズなんだ。</p>
+        <h3>なんで そう<ruby>見<rt>み</rt></ruby>えるの？</h3>
+        <p>
+          まわりに<strong><ruby>小<rt>ちい</rt></ruby>さい<ruby>丸<rt>まる</rt></ruby></strong>が あると、まんなかは<strong><ruby>大<rt>おお</rt></ruby>きく</strong><ruby>感<rt>かん</rt></ruby>じる。<br>
+          まわりに<strong><ruby>大<rt>おお</rt></ruby>きい<ruby>丸<rt>まる</rt></ruby></strong>が あると、まんなかは<strong><ruby>小<rt>ちい</rt></ruby>さく</strong><ruby>感<rt>かん</rt></ruby>じる。<br>
+          <ruby>目<rt>め</rt></ruby>は「まわりとくらべて」<ruby>感<rt>かん</rt></ruby>じちゃうんだね！
+        </p>
+        <p class="trivia">これは<strong>「エビングハウスの<ruby>錯視<rt>さくし</rt></ruby>」</strong>っていう、<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>目<rt>め</rt></ruby>のふしぎだよ。</p>
+      </div>
+    </section>
+
+    <!-- ====== ミュラー・リヤー錯視 ====== -->
+    <section id="muller" class="view">
+      <button class="back" data-back>← もどる</button>
+      <h1><ruby>長<rt>なが</rt></ruby>さくらべ</h1>
+      <p class="question"><ruby>上<rt>うえ</rt></ruby>の<ruby>線<rt>せん</rt></ruby>と<ruby>下<rt>した</rt></ruby>の<ruby>線<rt>せん</rt></ruby>、<br>どっちが<ruby>長<rt>なが</rt></ruby>く<ruby>見<rt>み</rt></ruby>える？</p>
+
+      <div class="illusion-stage">
+        <svg viewBox="0 0 500 240" class="illusion-svg">
+          <g stroke="#37474f" stroke-width="6" stroke-linecap="round" fill="none">
+            <line x1="100" y1="80" x2="400" y2="80"/>
+            <line x1="100" y1="80" x2="130" y2="55"/>
+            <line x1="100" y1="80" x2="130" y2="105"/>
+            <line x1="400" y1="80" x2="370" y2="55"/>
+            <line x1="400" y1="80" x2="370" y2="105"/>
+
+            <line x1="100" y1="170" x2="400" y2="170"/>
+            <line x1="100" y1="170" x2="70" y2="145"/>
+            <line x1="100" y1="170" x2="70" y2="195"/>
+            <line x1="400" y1="170" x2="430" y2="145"/>
+            <line x1="400" y1="170" x2="430" y2="195"/>
+          </g>
+        </svg>
+      </div>
+
+      <button class="reveal-btn" data-reveal><ruby>答<rt>こた</rt></ruby>えを<ruby>見<rt>み</rt></ruby>る</button>
+
+      <div class="answer hidden" data-answer>
+        <img class="answer-kito" src="images/kito_celebrate.png" alt="">
+        <h2 class="answer-title">どちらも ぴったり<ruby>同<rt>おな</rt></ruby>じ<ruby>長<rt>なが</rt></ruby>さ！</h2>
+        <p>ものさしで はかってみると、まんなかの<ruby>線<rt>せん</rt></ruby>は どっちも まったく<ruby>同<rt>おな</rt></ruby>じ。</p>
+        <h3>なんで そう<ruby>見<rt>み</rt></ruby>えるの？</h3>
+        <p>
+          <ruby>線<rt>せん</rt></ruby>のはじっこに ついている<strong><ruby>矢印<rt>やじるし</rt></ruby>の<ruby>向<rt>む</rt></ruby>き</strong>で、<br>
+          <ruby>脳<rt>のう</rt></ruby>みそが「<ruby>長<rt>なが</rt></ruby>さ」の<ruby>感<rt>かん</rt></ruby>じかたを<ruby>変<rt>か</rt></ruby>えてしまうんだ。<br>
+          <ruby>外<rt>そと</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がる<ruby>形<rt>かたち</rt></ruby>（&lt; &gt;）は<strong><ruby>長<rt>なが</rt></ruby>く</strong>、<br>
+          <ruby>内<rt>うち</rt></ruby>に<ruby>閉<rt>と</rt></ruby>じる<ruby>形<rt>かたち</rt></ruby>（&gt; &lt;）は<strong><ruby>短<rt>みじか</rt></ruby>く</strong><ruby>感<rt>かん</rt></ruby>じる。
+        </p>
+        <p class="trivia">これは<strong>「ミュラー・リヤーの<ruby>錯視<rt>さくし</rt></ruby>」</strong>っていうんだよ。</p>
+      </div>
+    </section>
+
+    <!-- ====== 同時対比 ====== -->
+    <section id="color" class="view">
+      <button class="back" data-back>← もどる</button>
+      <h1><ruby>同<rt>おな</rt></ruby>じ<ruby>色<rt>いろ</rt></ruby>？</h1>
+      <p class="question">まんなかの<ruby>四角<rt>しかく</rt></ruby>、<br>ふたつ<ruby>同<rt>おな</rt></ruby>じ<ruby>色<rt>いろ</rt></ruby>に<ruby>見<rt>み</rt></ruby>える？</p>
+
+      <div class="illusion-stage">
+        <svg viewBox="0 0 500 240" class="illusion-svg">
+          <rect x="20" y="20" width="220" height="200" fill="#1a1a1a"/>
+          <rect x="260" y="20" width="220" height="200" fill="#f0f0f0"/>
+          <rect x="95" y="80" width="80" height="80" fill="#888888"/>
+          <rect x="335" y="80" width="80" height="80" fill="#888888"/>
+        </svg>
+      </div>
+
+      <button class="reveal-btn" data-reveal><ruby>答<rt>こた</rt></ruby>えを<ruby>見<rt>み</rt></ruby>る</button>
+
+      <div class="answer hidden" data-answer>
+        <img class="answer-kito" src="images/kito_celebrate.png" alt="">
+        <h2 class="answer-title">じつは どちらも<ruby>同<rt>おな</rt></ruby>じグレー！</h2>
+        <p><ruby>黒<rt>くろ</rt></ruby>い<ruby>背景<rt>はいけい</rt></ruby>の<ruby>四角<rt>しかく</rt></ruby>は<strong><ruby>明<rt>あか</rt></ruby>るく</strong><ruby>見<rt>み</rt></ruby>えて、<ruby>白<rt>しろ</rt></ruby>い<ruby>背景<rt>はいけい</rt></ruby>の<ruby>四角<rt>しかく</rt></ruby>は<strong><ruby>暗<rt>くら</rt></ruby>く</strong><ruby>見<rt>み</rt></ruby>えるけど…<ruby>全<rt>ぜん</rt></ruby>ぶ<ruby>同<rt>おな</rt></ruby>じ<ruby>色<rt>いろ</rt></ruby>なんだ。</p>
+        <h3>なんで そう<ruby>見<rt>み</rt></ruby>えるの？</h3>
+        <p>
+          <ruby>目<rt>め</rt></ruby>は<ruby>色<rt>いろ</rt></ruby>を<strong>そのまま</strong><ruby>見<rt>み</rt></ruby>ているんじゃなくて、<br>
+          <strong>まわりとくらべて</strong><ruby>明<rt>あか</rt></ruby>るさを<ruby>決<rt>き</rt></ruby>めている。<br>
+          まわりが<ruby>暗<rt>くら</rt></ruby>いと、まんなかは<ruby>明<rt>あか</rt></ruby>るく<ruby>見<rt>み</rt></ruby>える。<br>
+          まわりが<ruby>明<rt>あか</rt></ruby>るいと、まんなかは<ruby>暗<rt>くら</rt></ruby>く<ruby>見<rt>み</rt></ruby>える。
+        </p>
+        <p class="trivia">これは<strong>「<ruby>同時対比<rt>どうじたいひ</rt></ruby>」</strong>という<ruby>錯視<rt>さくし</rt></ruby>だよ。</p>
+      </div>
+    </section>
+
+    <!-- ====== ヘルマン格子 ====== -->
+    <section id="hermann" class="view">
+      <button class="back" data-back>← もどる</button>
+      <h1><ruby>黒<rt>くろ</rt></ruby>い<ruby>点<rt>てん</rt></ruby>が<ruby>出<rt>で</rt></ruby>る！？</h1>
+      <p class="question"><ruby>白<rt>しろ</rt></ruby>い<ruby>線<rt>せん</rt></ruby>の<ruby>交差点<rt>こうさてん</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると…<br><ruby>何<rt>なに</rt></ruby>かが<ruby>見<rt>み</rt></ruby>えてこない？</p>
+
+      <div class="illusion-stage">
+        <div class="hermann-grid"></div>
+      </div>
+
+      <button class="reveal-btn" data-reveal><ruby>答<rt>こた</rt></ruby>えを<ruby>見<rt>み</rt></ruby>る</button>
+
+      <div class="answer hidden" data-answer>
+        <img class="answer-kito" src="images/kito_celebrate.png" alt="">
+        <h2 class="answer-title">じつは<ruby>黒<rt>くろ</rt></ruby>い<ruby>点<rt>てん</rt></ruby>は どこにも ない！</h2>
+        <p><ruby>白<rt>しろ</rt></ruby>い<ruby>線<rt>せん</rt></ruby>の<ruby>交差点<rt>こうさてん</rt></ruby>に、ちらちらと<ruby>黒<rt>くろ</rt></ruby>い<ruby>点<rt>てん</rt></ruby>が<ruby>見<rt>み</rt></ruby>える…<br>でも、よく<ruby>見<rt>み</rt></ruby>ると<ruby>全<rt>ぜん</rt></ruby>ぶ まっ<ruby>白<rt>しろ</rt></ruby>なんだ。</p>
+        <h3>なんで そう<ruby>見<rt>み</rt></ruby>えるの？</h3>
+        <p>
+          <ruby>目<rt>め</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には「<ruby>明<rt>あか</rt></ruby>るさを<ruby>感<rt>かん</rt></ruby>じる<ruby>部分<rt>ぶぶん</rt></ruby>」がたくさんある。<br>
+          <ruby>交差点<rt>こうさてん</rt></ruby>はまわりが<strong><ruby>全<rt>ぜん</rt></ruby>ぶ<ruby>白<rt>しろ</rt></ruby></strong>で とてもまぶしい。<br>
+          すると、<ruby>脳<rt>のう</rt></ruby>が「ここはちょっと<ruby>暗<rt>くら</rt></ruby>い」と<ruby>勘違<rt>かんちが</rt></ruby>いして、<br>
+          <ruby>黒<rt>くろ</rt></ruby>い<ruby>点<rt>てん</rt></ruby>が あるように<ruby>見<rt>み</rt></ruby>えてしまうんだ。
+        </p>
+        <p class="trivia">これは<strong>「ヘルマン<ruby>格子<rt>こうし</rt></ruby>」</strong>っていう、<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>錯視<rt>さくし</rt></ruby>だよ。</p>
+      </div>
+    </section>
+
+    <!-- ====== 残像錯視 ====== -->
+    <section id="afterimage" class="view">
+      <button class="back" data-back>← もどる</button>
+      <h1><ruby>色<rt>いろ</rt></ruby>がうかぶ！</h1>
+      <p class="question">まんなかの<strong>＋</strong>を<strong>10びょう</strong>じっと<ruby>見<rt>み</rt></ruby>つめてね。<br>そのあと、<strong><ruby>魔法<rt>まほう</rt></ruby></strong>がおこるよ！</p>
+
+      <div class="illusion-stage afterimage-stage">
+        <div class="ai-screen ai-color" data-ai-color>
+          <div class="ai-shape"></div>
+          <div class="ai-fixation">＋</div>
+        </div>
+        <div class="ai-screen ai-white hidden" data-ai-white>
+          <div class="ai-fixation">＋</div>
+          <p class="ai-message">そのまま<ruby>見<rt>み</rt></ruby>て！<br><strong><ruby>色<rt>いろ</rt></ruby>がうかぶ</strong>よ</p>
+        </div>
+        <div class="ai-countdown hidden" data-ai-countdown>10</div>
+      </div>
+
+      <button class="reveal-btn ai-start-btn" data-ai-start>はじめる！</button>
+      <button class="reveal-btn hidden" data-reveal data-ai-reveal><ruby>答<rt>こた</rt></ruby>えを<ruby>見<rt>み</rt></ruby>る</button>
+
+      <div class="answer hidden" data-answer>
+        <img class="answer-kito" src="images/kito_celebrate.png" alt="">
+        <h2 class="answer-title"><ruby>反対<rt>はんたい</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>がうかんだ！</h2>
+        <p><ruby>緑<rt>みどり</rt></ruby>を じっと<ruby>見<rt>み</rt></ruby>てから<ruby>白<rt>しろ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<strong>マゼンタ（ピンク<ruby>赤<rt>あか</rt></ruby>）</strong>がぼんやり<ruby>見<rt>み</rt></ruby>えるよ。</p>
+        <h3>なんでそう<ruby>見<rt>み</rt></ruby>えるの？</h3>
+        <p>
+          <ruby>目<rt>め</rt></ruby>のおくには、<ruby>色<rt>いろ</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じる<strong>3<ruby>種類<rt>しゅるい</rt></ruby></strong>のセンサー（<ruby>赤<rt>あか</rt></ruby>・<ruby>緑<rt>みどり</rt></ruby>・<ruby>青<rt>あお</rt></ruby>）がある。<br>
+          <ruby>同<rt>おな</rt></ruby>じ<ruby>色<rt>いろ</rt></ruby>を<ruby>長<rt>なが</rt></ruby>く<ruby>見<rt>み</rt></ruby>ると、そのセンサーが<strong>つかれて</strong>しまう。<br>
+          そのあと<ruby>白<rt>しろ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、つかれていない<ruby>反対<rt>はんたい</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>のセンサーだけが<ruby>働<rt>はたら</rt></ruby>いて、<br>
+          そっちの<ruby>色<rt>いろ</rt></ruby>がうかんで<ruby>見<rt>み</rt></ruby>えるんだ！
+        </p>
+        <p class="trivia">これは<strong>「<ruby>補色<rt>ほしょく</rt></ruby><ruby>残像<rt>ざんぞう</rt></ruby>」</strong>っていう<ruby>目<rt>め</rt></ruby>のふしぎ。じぶんで<ruby>魔法<rt>まほう</rt></ruby>を<ruby>起<rt>お</rt></ruby>こせるね！</p>
+      </div>
+    </section>
+
+    <!-- ====== カフェウォール錯視 ====== -->
+    <section id="cafewall" class="view">
+      <button class="back" data-back>← もどる</button>
+      <h1><ruby>線<rt>せん</rt></ruby>がゆがむ！</h1>
+      <p class="question"><ruby>横線<rt>よこせん</rt></ruby>は<strong>まっすぐ</strong>？それとも<strong><ruby>斜<rt>なな</rt></ruby>め</strong>？</p>
+
+      <div class="illusion-stage">
+        <div class="cafewall-wrap" data-cafewall>
+          <img src="images/illusion_cafewall.png" class="illusion-image" alt="カフェウォール錯視">
+          <div class="cw-rulers" data-cw-rulers>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+            <div class="cw-line"></div>
+          </div>
+        </div>
+      </div>
+
+      <button class="reveal-btn" data-reveal data-cw-reveal><ruby>答<rt>こた</rt></ruby>えを<ruby>見<rt>み</rt></ruby>る</button>
+
+      <div class="answer hidden" data-answer>
+        <img class="answer-kito" src="images/kito_celebrate.png" alt="">
+        <h2 class="answer-title">じつは<strong>ぜんぶ まっすぐ</strong>！</h2>
+        <p><ruby>赤<rt>あか</rt></ruby>い<ruby>線<rt>せん</rt></ruby>でたしかめると、<ruby>横線<rt>よこせん</rt></ruby>は<strong>すべて<ruby>平行<rt>へいこう</rt></ruby></strong>なんだ。</p>
+        <h3>なんでそう<ruby>見<rt>み</rt></ruby>えるの？</h3>
+        <p>
+          <ruby>黒<rt>くろ</rt></ruby>と<ruby>白<rt>しろ</rt></ruby>のタイルが<strong><ruby>段<rt>だん</rt></ruby>ごとに ずれて</strong><ruby>並<rt>なら</rt></ruby>んでいる。<br>
+          そして タイルの<ruby>間<rt>あいだ</rt></ruby>に <ruby>細<rt>ほそ</rt></ruby>い<strong>グレーのライン</strong>がある。<br>
+          <ruby>脳<rt>のう</rt></ruby>は ずれた タイルの<ruby>角<rt>かど</rt></ruby>を「<ruby>線<rt>せん</rt></ruby>がたおれている」と<ruby>勘違<rt>かんちが</rt></ruby>いして、<br>
+          まっすぐな<ruby>線<rt>せん</rt></ruby>を<strong><ruby>斜<rt>なな</rt></ruby>めに</strong><ruby>感<rt>かん</rt></ruby>じてしまう。
+        </p>
+        <p class="trivia">これは<strong>「カフェウォール<ruby>錯視<rt>さくし</rt></ruby>」</strong>。イギリスのカフェの <ruby>外壁<rt>がいへき</rt></ruby>で<ruby>見<rt>み</rt></ruby>つかったから この<ruby>名前<rt>なまえ</rt></ruby>になったよ。</p>
+      </div>
+    </section>
+
+    <!-- ====== ペンローズの三角形 ====== -->
+    <section id="penrose" class="view">
+      <button class="back" data-back>← もどる</button>
+      <h1>ありえない<ruby>三角<rt>さんかく</rt></ruby>！</h1>
+      <p class="question">この<ruby>三角形<rt>さんかっけい</rt></ruby>、<br><strong>3D（<ruby>立体<rt>りったい</rt></ruby>）</strong>として<ruby>作<rt>つく</rt></ruby>れるかな？</p>
+
+      <div class="illusion-stage">
+        <img src="images/illusion_penrose.png" class="illusion-image penrose-image" alt="ペンローズの三角形">
+      </div>
+
+      <button class="reveal-btn" data-reveal><ruby>答<rt>こた</rt></ruby>えを<ruby>見<rt>み</rt></ruby>る</button>
+
+      <div class="answer hidden" data-answer>
+        <img class="answer-kito" src="images/kito_celebrate.png" alt="">
+        <h2 class="answer-title">じつは<strong><ruby>作<rt>つく</rt></ruby>れない</strong>！</h2>
+        <p>この<ruby>三角形<rt>さんかっけい</rt></ruby>は、<ruby>立体<rt>りったい</rt></ruby>として<strong>この<ruby>世<rt>よ</rt></ruby>に <ruby>存在<rt>そんざい</rt></ruby>できない</strong>かたち。<br><ruby>絵<rt>え</rt></ruby>に かいたときだけ「<ruby>立体<rt>りったい</rt></ruby>っぽく<ruby>見<rt>み</rt></ruby>える」だけなんだ。</p>
+        <h3>なんでそう<ruby>見<rt>み</rt></ruby>えるの？</h3>
+        <p>
+          <ruby>脳<rt>のう</rt></ruby>は <ruby>絵<rt>え</rt></ruby>を<ruby>見<rt>み</rt></ruby>たとき、「これは <strong><ruby>3<rt>さん</rt></ruby><ruby>本<rt>ぼん</rt></ruby>の<ruby>柱<rt>はしら</rt></ruby></strong>がつながってる」と<ruby>勝手<rt>かって</rt></ruby>に<ruby>考<rt>かんが</rt></ruby>える。<br>
+          でも、<ruby>角<rt>かど</rt></ruby>っこを よーく<ruby>見<rt>み</rt></ruby>ると、<ruby>柱<rt>はしら</rt></ruby>が<strong>あちこちで <ruby>奥行<rt>おくゆ</rt></ruby>きが ちがう</strong>。<br>
+          <ruby>2<rt>に</rt></ruby><ruby>次元<rt>じげん</rt></ruby>では つながって<ruby>見<rt>み</rt></ruby>えても、<ruby>3<rt>さん</rt></ruby><ruby>次元<rt>じげん</rt></ruby>では <strong><ruby>絶対<rt>ぜったい</rt></ruby>に つながらない</strong>んだ。
+        </p>
+        <p class="trivia">これは<strong>「ペンローズの<ruby>三角形<rt>さんかっけい</rt></ruby>」</strong>。<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>不可能<rt>ふかのう</rt></ruby><ruby>図形<rt>ずけい</rt></ruby>のひとつで、<ruby>画家<rt>がか</rt></ruby>のエッシャーも たくさん かいたよ！</p>
+      </div>
+    </section>
+
+    <!-- ====== メビウスの輪 ====== -->
+    <section id="mobius" class="view">
+      <button class="back" data-back>← もどる</button>
+      <h1><ruby>終<rt>お</rt></ruby>わらないリボン</h1>
+      <p class="question">このリボンの<strong><ruby>表<rt>おもて</rt></ruby>だけ</strong>を、<br>ゆびで なぞってみよう！</p>
+
+      <div class="illusion-stage mobius-stage">
+        <div class="mobius-wrap">
+          <img src="images/illusion_mobius.png" class="illusion-image mobius-image" alt="メビウスの輪">
+          <svg viewBox="0 0 400 220" class="mobius-overlay" preserveAspectRatio="none">
+            <path id="mobius-strip"
+              d="M 60 110 C 60 50, 200 50, 200 110 C 200 170, 340 170, 340 110 C 340 50, 200 50, 200 110 C 200 170, 60 170, 60 110 Z"
+              fill="none" stroke="transparent" stroke-width="0"/>
+            <path id="mobius-trace"
+              d="M 60 110 C 60 50, 200 50, 200 110 C 200 170, 340 170, 340 110 C 340 50, 200 50, 200 110 C 200 170, 60 170, 60 110 Z"
+              fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"
+              pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" opacity="0"
+              filter="drop-shadow(0 0 4px rgba(255,95,162,0.9))"/>
+            <circle id="mobius-finger" cx="60" cy="110" r="14" fill="#fff" stroke="#ff5fa2" stroke-width="3" opacity="0"/>
+          </svg>
+        </div>
+        <p class="mobius-hint" data-mobius-hint><ruby>下<rt>した</rt></ruby>のボタンをタップ！</p>
+      </div>
+
+      <button class="reveal-btn" data-mobius-trace>ゆびで なぞる！</button>
+      <button class="reveal-btn hidden" data-reveal data-mobius-reveal><ruby>答<rt>こた</rt></ruby>えを<ruby>見<rt>み</rt></ruby>る</button>
+
+      <div class="answer hidden" data-answer>
+        <img class="answer-kito" src="images/kito_celebrate.png" alt="">
+        <h2 class="answer-title"><ruby>面<rt>めん</rt></ruby>は<strong>1つだけ</strong>！</h2>
+        <p>このリボンには、<ruby>表<rt>おもて</rt></ruby>と<ruby>裏<rt>うら</rt></ruby>の<strong>くべつがない</strong>んだ。なぞって<ruby>進<rt>すす</rt></ruby>むと、いつのまにか<ruby>反対側<rt>はんたいがわ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>って<ruby>戻<rt>もど</rt></ruby>ってきたでしょ？</p>
+        <h3>なんでそうなるの？</h3>
+        <p>
+          <ruby>普通<rt>ふつう</rt></ruby>のリボンは、<ruby>表<rt>おもて</rt></ruby>と<ruby>裏<rt>うら</rt></ruby>の<strong>2つの<ruby>面<rt>めん</rt></ruby></strong>がある。<br>
+          でもこのリボンは <ruby>輪<rt>わ</rt></ruby>っかにする<ruby>前<rt>まえ</rt></ruby>に<strong>1かいねじって</strong>からつないであるんだ。<br>
+          だから、<ruby>表<rt>おもて</rt></ruby>を<ruby>進<rt>すす</rt></ruby>んでいると<strong>ねじれた<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>裏<rt>うら</rt></ruby>に<ruby>移<rt>うつ</rt></ruby>って</strong>、<br>
+          そのまま<ruby>1<rt>いっ</rt></ruby><ruby>周<rt>しゅう</rt></ruby>すると もとの<ruby>位置<rt>いち</rt></ruby>に <ruby>戻<rt>もど</rt></ruby>ってくる。
+        </p>
+        <p class="trivia">これは<strong>「メビウスの<ruby>輪<rt>わ</rt></ruby>」</strong>っていう<ruby>数学<rt>すうがく</rt></ruby>のふしぎ。<ruby>紙<rt>かみ</rt></ruby>テープを ねじって のりで つなげると<ruby>本物<rt>ほんもの</rt></ruby>が <ruby>作<rt>つく</rt></ruby>れるよ！おうちでためしてみて！</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
